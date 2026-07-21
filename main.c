@@ -50,6 +50,14 @@ int main(void) {
                         ++token_id;
                     }
                     break;
+                case '>':
+                case '<':
+                case '|':
+                    token_count++;
+                    token_id = 0;
+                    tokens[token_count][token_id] = line[i];
+                    token_count++;
+                    break;
                 default:
                     tokens[token_count][token_id] = line[i];
                     ++token_id;
